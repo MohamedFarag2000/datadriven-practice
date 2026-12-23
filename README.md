@@ -8,7 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/bold_briar_6666), committe
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
-| [Suspected Bot Sessions](./practice/sql/suspected-bot-sessions) | SQL | Medium | 2026-10-16 |
+| [Gone in Seconds](./practice/sql/gone-in-seconds) | SQL | Medium | 2026-10-16 |
 
 <!-- datadriven:index:end -->
 
